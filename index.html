@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Life</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Life</h1>
+    <p>¡A toda velocidad!</p>
+  </header>
+
+  <nav>
+    <a href="#Perfil Personal & Contacto">Perfil Personal & Contacto</a>
+    <a href="#Formación & Aptitudes">Formación & Aptitudes</a>
+    <a href="#Experiencia">Experiencias</a>
+    <a href="#Motivación">Motivación</a>
+    <a href="#Destrezas">Destrezas</a>
+  </nav>
+  <audio id="musica" loop>
+  <source src="Spagonia Night Sonic Unleashed OST.mp3" type="audio/mpeg">
+</audio>
+
+<button id="play-music">Gotta Go Fast!⚡</button>
+
+<section id="Perfil Personal & Contacto">
+  <h2>👤 Perfil Personal & Contacto</h2>
+
+  <div style="display:flex; align-items:center; gap:20px;">
+
+    <img src="Gabriel.jpeg" alt="Foto de perfil" width="400"
+style="border-radius:15px; border:4px solid #0963c9;">
+
+    <div>
+      <p><strong>Nombres:</strong> Gabriel Andrés.</p>
+      <p><strong>Apellidos:</strong> Torres Cueto.</p>
+      <p><strong>Edad:</strong> 18 años.</p>
+      <p><strong>Sexo:</strong> Masculino.</p>
+      <p><strong>Correo electrónico:</strong> torrescuetogabriel@gmail.com</p>
+      <p><strong>Número de teléfono:</strong> 69669397.</p>
+      <p><strong>Número de referencia:</strong> 74416086.</p>
+    </div>
+
+  </div>
+</section>
+
+  <section id="Formación & Aptitudes">
+    <h2>🎓 Formación & Aptitudes</h2>
+    <div class="personajes">
+      <div class="card">
+        <img src="colegio.jpg" alt="Frodo">
+        <h3>Grado de Formación</h3>
+        <p><strong>Educación Primaria:</strong> Colegio Simón Rodríguez (1.º – 5.º de Primaria).</p>
+        <p><strong>Educación Secundaria:</strong> Colegio Santa Ana (6.º de Primaria – 6.º de Secundaria).</p>
+        <p><strong>Educación Universitaria:</strong> Estudiante de Ingeniería en Sistemas — Universidad Mayor Real y Pontificia de San Francisco Xavier (2026 – Actualidad).</p>
+      </div>
+      <div class="card">
+        <img src="idiomas.jpg" alt="Gandalf">
+        <h3>Nivel de Idiomas:</h3>
+        <p><strong>Español:</strong> Nativo.</p>
+        <p><strong>Inglés:</strong> A2 — Básico.</p>
+      </div>
+    </div>
+  </section>
+
+<section id="Experiencia">
+  <h2>💼 Experiencias</h2>
+  <p id="info-marcador">¡Los lugares donde he estado están marcados en el mapa, sígueme si puedes!</p>
+
+  <div class="map-container">
+    <img src="mapa bolivia.png" alt="Mapa de la Tierra Media" class="mapa">
+    <div class="marker" id="rivendel" style="top: 70%; left: 45%;" data-info="Olimpiadas: TITI y USFX (2024, 2022, 2021) y competencias colegiales (2022–2023)."></div>
+    <div class="marker" id="hobbiton" style="top: 38%; left: 20%;" data-info="Olimpiada de Química — UMSA (2024)."></div>
+    <div class="marker" id="mordor" style="top: 57%; left: 39%;" data-info="Eventos académicos: Olimpiada UMSA (2024) y Encuentro Misionero (2024)"></div>
+    <div id="tooltip" class="tooltip"></div>
+  </div>
+
+  <p>Estos son los principales eventos y competencias en los que he participado:</p>
+
+ <div class="experiencias-grid">
+  <div class="curiosidad">
+       🏆<strong>Reconocimiento a la Excelencia - Colegio Santa Ana (2025):</strong> Certificado otorgado por dedicación, talento y esfuerzo, dejando en alto el nombre de nuestra ciudad y del colegio como ejemplo de superación.
+      <div class="galeria-fotos"> <img src="Certificado Colegio Santa Ana.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+      🥈 <strong>Ganador del Certamen "Desafío del Saber" (2025):</strong> Segundo lugar en la competencia de conocimientos generales y académicos en el área de Ingeniería y Tecnología
+     <div class="galeria-fotos">  <img src="Titi certificado.jpg" class="foto-evidencia">  <img src="Titis.jpg" class="foto-evidencia"> </div>
+     </div>
+    <div class="curiosidad">
+       🏫<strong>Olimpiadas Científicas-Universidad Mayor de San Simón (2025):</strong> Participación destacada en la etapa clasificatoria de Química.
+      <div class="galeria-fotos"> <img src="imagen UMSA cocha.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+       🏫<strong>Seminario Taller de Liderazgo (2025):</strong> Participación destacada en la Gran Cruzada Latinoamericana por el desarrollo integral de la persona (80 hrs. académicas).
+      <div class="galeria-fotos"> <img src="Liderazgo.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+       ⛪<strong>Participación en encuentro misionero (2024):</strong>Grupo Juvenil Santa Ana “JUSA”, Cochabamba.
+      <div class="galeria-fotos"> <img src="Jusa.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+       🥈<strong>Olimpiada de Química - Universidad Mayor de San Andrés (2024):</strong> Segundo Lugar (Medalla de Plata) a nivel universitario/secundario.
+      <div class="galeria-fotos"> <img src="umsa certificado.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+       🥉<strong>Olimpiadas Internas Colegio Santa Ana (2024):</strong> Tercer Lugar en la disciplina de Química.
+      <div class="galeria-fotos"> <img src="Quimica tercer lugar.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+       🥇<strong>Olimpiadas Internas Colegio Santa Ana (2023):</strong> Primer Lugar (Medalla de Oro) en la disciplina de Química.
+      <div class="galeria-fotos"> <img src="quimica primer lugar.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+       🥉<strong>12a. Olimpiada Científica Estudiantil Plurinacional (2023):</strong> Clasificado a la Tercera Etapa Departamental en el área de Química - Cuarto de Secundaria, otorgado por la Dirección Distrital de Educación SUCRE.
+      <div class="galeria-fotos"> <img src="Pluris 2023.jpg" class="foto-evidencia"> </div>
+    </div>
+    <div class="curiosidad">
+       📜<strong>Olimpiada de Química - USFX de Chuquisaca (2022)</strong> Ganador en 5to lugar con Mención de Honor por excelencia académica.
+      <div class="galeria-fotos"> <img src="quimica 5to lugar 2022.jpg" class="foto-evidencia"> </div>
+    </div>
+    
+    <div class="curiosidad">
+       🏅<strong>10a. Olimpiada Científica Estudiantil Plurinacional (2022):</strong> Diploma de Mención de Honor obtenido en la Etapa Departamental en el área de Química - Segundo de Secundaria, otorgado por la Dirección Departamental de Educación de Chuquisaca.
+      <div class="galeria-fotos"> <img src="pluris 2022.jpg" class="foto-evidencia"> </div>
+    </div>
+    </div>
+</section>
+<script src="script.js"></script>
+
+<section id="Motivación">
+  <h2>🎯 Motivación</h2>
+  <div>
+    Elegir una carrera no es una tarea sencilla; es una de las decisiones más importantes en la vida de una persona, ya que definirá no solo lo que harás durante los próximos 4 o 5 años, sino también el rumbo de tu futuro profesional y personal. Además, si uno se equivoca, ese tiempo puede extenderse hasta 6 o 7 años, lo que implica esfuerzo, dedicación y sacrificio. Por esa razón, para mí, tomar esta decisión fue un proceso largo y complicado. Pensé en mi carrera ideal durante varios años, analicé distintas opciones e imaginé mi vida en cada una de ellas, pero aun así, durante mucho tiempo no lograba llegar a una conclusión que me hiciera sentir completamente seguro.
+
+En un principio, consideré estudiar Psicología, porque siempre me gustó escuchar a los demás e intentar ayudarlos con sus problemas. Sentía que era una carrera muy humana y significativa, ya que permite comprender a las personas y contribuir a su bienestar emocional. Sin embargo, con el paso del tiempo, me di cuenta de que, aunque me gustaba la idea de ayudar, no era algo que realmente me apasionara ni me hiciera sentir completamente satisfecho. Sentía que me faltaba ese entusiasmo y esa motivación que considero necesarios para dedicarme a una profesión durante toda mi vida.
+
+Después, pensé en estudiar Ingeniería Química, ya que durante muchos años la Química fue mi materia favorita. Me gustaban sus conceptos, sus experimentos y la forma en que explicaba el funcionamiento de muchas cosas a nuestro alrededor. Participé en distintas olimpiadas, asistí a varios viajes relacionados con esta área y me esforcé mucho por aprender cada vez más. En ese momento, la Química era algo que realmente me apasionaba. No obstante, con el tiempo, esa pasión fue disminuyendo. Llegó un punto en el que ya no la disfrutaba de la misma manera, y muchas veces participaba en actividades relacionadas con la Química más por la presión social que por mi propio interés. Sentía que los demás esperaban que yo estuviera ahí, que debía hacerlo porque era “bueno en eso”. Esa presión hizo que poco a poco mi motivación desapareciera, hasta darme cuenta de que ese no era el camino que quería seguir.
+
+Finalmente, descubrí la carrera de Ingeniería en Sistemas, y fue ahí donde encontré algo con lo que realmente me sentí identificado. Desde pequeño, las computadoras siempre formaron parte de mi vida. Me gustaba jugar en ellas, explorar programas, aprender cosas nuevas y utilizarlas en diferentes ámbitos. Con el tiempo, ese interés no desapareció, sino que creció aún más, especialmente gracias a los videojuegos. Los videojuegos no solo fueron una forma de entretenimiento, sino también una fuente de inspiración. Pasé muchos momentos importantes junto a mis amigos jugando, compartiendo experiencias y creando recuerdos. Fue entonces cuando surgió la idea de que, en lugar de solo jugar, también podríamos crear nuestros propios videojuegos y mods, construir algo que naciera de nuestra imaginación y que otras personas pudieran disfrutar.
+
+Esa idea se convirtió en una meta y en una motivación muy importante para mí. Comprendí que la Ingeniería en Sistemas no solo me permitiría trabajar con computadoras, sino también aprender a programar, desarrollar proyectos y, eventualmente, crear mis propios videojuegos. Mi motivación más grande es comenzar aprendiendo desde lo más básico, entendiendo los fundamentos de la programación y mejorando poco a poco con la práctica y la experiencia. Sé que el camino no será fácil y que requerirá esfuerzo, constancia y dedicación, pero también sé que es algo que realmente me apasiona.
+
+Mi objetivo es empezar con proyectos pequeños y sencillos, adquirir experiencia y, con el tiempo, trabajar en proyectos más grandes y ambiciosos. Aspiro a poder emprender, crear mis propios juegos y, si es posible, hacerlo junto a mis amigos, con quienes nació esta idea. Más que una simple carrera, siento que es una oportunidad para convertir en realidad algo que siempre me ha gustado.
+
+Por todas estas razones, decidí elegir la carrera de Ingeniería en Sistemas. No fue una decisión rápida ni sencilla, pero fue una decisión consciente, basada en mis intereses, mis experiencias y mis sueños. Estoy convencido de que este es el camino correcto para mí, y tengo la motivación y las ganas necesarias para seguir adelante y construir mi futuro en esta área.
+    </div>
+</section>
+
+<section id="Destrezas">
+  <h2>🛠️ Destrezas</h2>
+  <div class="curiosidades-container">
+    <div class="curiosidad">
+      <h3>Lo que tengo</h3>
+  <ul>
+    <li><strong>Ofimática:</strong> Manejo de Word, Excel y PowerPoint (Nivel Básico).</li>
+    <li><strong>Diseño/Web:</strong> Conocimientos básicos en HTML5 y CSS3.</li>
+    <li><strong>Edición:</strong> Uso de herramientas como Canva, CapCut y Photoshop.</li>
+    <li><strong>Responsabilidad y Puntualidad:</strong> Siempre puntual.</li>
+    <li><strong>Trabajo en Equipo:</strong> Me gusta colaborar con los demás.</li>
+  </ul>
+    </div>
+    <div class="curiosidad">
+      <h3>Lo que necesito</h3>
+  <ul>
+   
+  <li><strong>Programación.</strong></li>
+    <li><strong>Uso de motores de videojuegos.</strong></li>
+    <li><strong>Lógica y resolución de problemas.</strong></li>
+    <li><strong>Pensamiento Crítico.</strong></li>
+  <li><strong>Aprendizaje Continuo.</strong></li>
+  <li><strong>Paciencia y práctica.</strong> </li>
+  </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
+<footer>
+    <p> © Página creada por Gabriel Andrés Torres Cueto.</p>
+  </footer>
